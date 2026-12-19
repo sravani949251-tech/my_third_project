@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <!-- Keep the HTML file inside your project's src/main/webapp (or WebContent) folder -->
+<form  action="http://localhost:8089/app/Backcon" method="post" onsubmit="return validateform()" name="myform">
+
+        <!-- <form name="myform" action="http://localhost:8643/workshop/Backend" method="post" onsubmit="return validateform()"> -->
+<br><br>
+            NAME: <input type="text" name="name"><br><br>
+            EMAIL: <input type="email" name="email"><br><br>
+            PASSWORD: <input type="password" name="pass"><br><br>
+            CONTACT: <input type="tel" name="cont"><br><br>
+            <input type="submit"><br><br>
+        </form>
+    </center>
+    <script src="script.js"></script>
+</body>
+</html>
